@@ -1,0 +1,72 @@
+name: Deploy to Staging
+
+on:
+  workflow_run:
+    workflows: ["CI"]
+    types: [completed]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  deploy:
+    name: Deploy to Azure App Service (staging)
+    runs-on: ubuntu-latest
+    if: ${{ github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v3
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Publish
+        run: dotnet publish --configuration Release -o ./publish
+
+      - name: Azure Login (OIDC)
+        uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+          enable-oidc: true
+
+      - name: Deploy to App Service slot
+        uses: azure/webapps-deploy@v3
+        with:
+          app-name: ${{ secrets.AZURE_WEBAPP_NAME }}
+          slot-name: staging
+          package: ./publish
+
+      - name: Smoke test /health
+        id: smoke
+        run: |
+          URL="https://${{ secrets.AZURE_WEBAPP_NAME }}-staging.azurewebsites.net/health"
+          echo "Calling $URL"
+          status=$(curl -s -o /dev/null -w "%{http_code}" "$URL")
+          echo "status=$status" >> $GITHUB_OUTPUT
+          if [ "$status" -ne 200 ]; then
+            echo "Health check failed (HTTP $status)"
+            exit 1
+          fi
+
+      - name: Notify Slack/Teams on success
+        if: success()
+        env:
+          WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
+          APP: ${{ secrets.AZURE_WEBAPP_NAME }}
+        run: |
+          payload=$(jq -n --arg app "$APP" '{text: "Deployment to staging succeeded for " + $app}')
+          curl -s -X POST -H 'Content-Type: application/json' --data "$payload" "$WEBHOOK" || true
+
+      - name: Notify Slack/Teams on failure
+        if: failure()
+        env:
+          WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
+          APP: ${{ secrets.AZURE_WEBAPP_NAME }}
+        run: |
+          payload=$(jq -n --arg app "$APP" '{text: "Deployment to staging FAILED for " + $app}')
+          curl -s -X POST -H 'Content-Type: application/json' --data "$payload" "$WEBHOOK" || true
