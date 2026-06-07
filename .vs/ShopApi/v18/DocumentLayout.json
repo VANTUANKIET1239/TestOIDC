@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6D71626-49E8-4909-B645-586E33A9D791}|ShopApi\\ShopApi.csproj|c:\\users\\qor765\\downloads\\labs_final\\labs_final\\lab-2.2\\shopapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6D71626-49E8-4909-B645-586E33A9D791}|ShopApi\\ShopApi.csproj|solutionrelative:shopapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6D71626-49E8-4909-B645-586E33A9D791}|ShopApi\\ShopApi.csproj|c:\\users\\qor765\\downloads\\labs_final\\labs_final\\lab-2.2\\shopapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6D71626-49E8-4909-B645-586E33A9D791}|ShopApi\\ShopApi.csproj|solutionrelative:shopapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\Migrations\\20260606080354_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ShopApi\\Migrations\\20260606080354_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6D71626-49E8-4909-B645-586E33A9D791}|ShopApi\\ShopApi.csproj|c:\\users\\qor765\\downloads\\labs_final\\labs_final\\lab-2.2\\shopapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6D71626-49E8-4909-B645-586E33A9D791}|ShopApi\\ShopApi.csproj|solutionrelative:shopapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6D71626-49E8-4909-B645-586E33A9D791}|ShopApi\\ShopApi.csproj|c:\\users\\qor765\\downloads\\labs_final\\labs_final\\lab-2.2\\shopapi\\shopapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E6D71626-49E8-4909-B645-586E33A9D791}|ShopApi\\ShopApi.csproj|solutionrelative:shopapi\\shopapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\appsettings.json",
+              "RelativeDocumentMoniker": "ShopApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\appsettings.json",
+              "RelativeToolTip": "ShopApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-06T08:05:50.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260606080354_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\Migrations\\20260606080354_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ShopApi\\Migrations\\20260606080354_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\Migrations\\20260606080354_InitialCreate.cs",
+              "RelativeToolTip": "ShopApi\\Migrations\\20260606080354_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:03:54.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\Program.cs",
+              "RelativeDocumentMoniker": "ShopApi\\Program.cs",
+              "ToolTip": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\Program.cs",
+              "RelativeToolTip": "ShopApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:03:42.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ShopApi\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ShopApi\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAswHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T08:03:17.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShopApi",
+              "DocumentMoniker": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\ShopApi.csproj",
+              "RelativeDocumentMoniker": "ShopApi\\ShopApi.csproj",
+              "ToolTip": "C:\\Users\\qor765\\Downloads\\labs_final\\labs_final\\lab-2.2\\ShopApi\\ShopApi.csproj",
+              "RelativeToolTip": "ShopApi\\ShopApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-06T07:49:21.21Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
